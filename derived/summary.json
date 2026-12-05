@@ -1,0 +1,2597 @@
+{
+ "awaiting_resolution": [
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.4955,
+   "end_ts": 1796338800,
+   "event_id": "1489595",
+   "event_title": "Ethereum ETF Flows on December 3?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": null,
+   "market_id": "7500889",
+   "quality": null,
+   "question": "Ethereum ETF Flows on December 3?",
+   "relevance": "low",
+   "status": "unresolved",
+   "subcategory": "etf_flows",
+   "url": "https://polymarket.com/event/ethereum-etf-flows-on-december-3-2026",
+   "volume": 10.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.53,
+   "end_ts": 1774915200,
+   "event_id": "218007",
+   "event_title": "Judy Shelton Fed Chair Nomination Odds above ___  by March 31?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": ">5%",
+   "market_id": "1400258",
+   "quality": null,
+   "question": "Judy Shelton Fed Chair Nomination Odds >5% by March 31?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/judy-shelton-fed-chair-nomination-odds-above-by-march-31",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.195,
+   "end_ts": 1774915200,
+   "event_id": "218007",
+   "event_title": "Judy Shelton Fed Chair Nomination Odds above ___  by March 31?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": ">10%",
+   "market_id": "1400261",
+   "quality": null,
+   "question": "Judy Shelton Fed Chair Nomination Odds >10% by March 31?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/judy-shelton-fed-chair-nomination-odds-above-by-march-31",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person A",
+   "market_id": "515453",
+   "quality": null,
+   "question": "Will Trump announce Person A as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person C",
+   "market_id": "515455",
+   "quality": null,
+   "question": "Will Trump announce Person C as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person E",
+   "market_id": "515457",
+   "quality": null,
+   "question": "Will Trump announce Person E as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person F",
+   "market_id": "515458",
+   "quality": null,
+   "question": "Will Trump announce Person F as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": null,
+   "market_id": "515459",
+   "quality": null,
+   "question": "Will Trump announce Person G as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Other",
+   "market_id": "515460",
+   "quality": null,
+   "question": "Will Trump announce someone else as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "<200k",
+   "market_id": "254273",
+   "quality": null,
+   "question": "Will US gain less than 200k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 18151.23,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "200k-250k",
+   "market_id": "254274",
+   "quality": null,
+   "question": "Will US gain 200k-250k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 14648.41,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "250k-300k",
+   "market_id": "254275",
+   "quality": null,
+   "question": "Will US gain 250k-300k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 10104.67,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "300k-353k",
+   "market_id": "254276",
+   "quality": null,
+   "question": "Will US gain 300k-353k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 15173.16,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": ">353k (January #)",
+   "market_id": "254277",
+   "quality": null,
+   "question": "Will US gain more than 353k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 24821.01,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "<$10b",
+   "market_id": "253778",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM under $10 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 604171.53,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "$10-30b",
+   "market_id": "253779",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM between $10-30 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 149306.39,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "$30-60b",
+   "market_id": "253782",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM between $30-60 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 109277.68,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": ">$60b",
+   "market_id": "253783",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM over $60 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 154511.21,
+   "winner": null
+  }
+ ],
+ "by_category_final": {
+  "crypto_events": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.9805458292500236,
+    "bss_vs_base_rate_ci95": [
+     0.964143065482676,
+     0.9932979426247721
+    ],
+    "bss_vs_uniform": 0.9776695833333333,
+    "bss_vs_uniform_ci95": [
+     0.9640595833333333,
+     0.9908731666666667
+    ],
+    "ci95": [
+     0.002290395833333334,
+     0.008985895833333334
+    ],
+    "mean_brier": 0.005582604166666667,
+    "mean_brier_base_rate": 0.2869618159732386,
+    "n_events": 12
+   },
+   "multiclass": {
+    "bss_vs_uniform": null,
+    "bss_vs_uniform_ci95": null,
+    "ci95": null,
+    "mean_brier": null,
+    "n_events": 0
+   },
+   "n_events": 12,
+   "pooled_bss_vs_uniform": 0.9776695833333333
+  },
+  "crypto_regulation": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.9715220860176548,
+    "bss_vs_base_rate_ci95": [
+     0.9344812857439351,
+     0.9932206046085724
+    ],
+    "bss_vs_uniform": 0.9761054114583333,
+    "bss_vs_uniform_ci95": [
+     0.9466214739583333,
+     0.9947271354166667
+    ],
+    "ci95": [
+     0.0013197356770833328,
+     0.013415494791666666
+    ],
+    "mean_brier": 0.005973647135416666,
+    "mean_brier_base_rate": 0.20976421022691485,
+    "n_events": 16
+   },
+   "multiclass": {
+    "bss_vs_uniform": null,
+    "bss_vs_uniform_ci95": null,
+    "ci95": null,
+    "mean_brier": null,
+    "n_events": 0
+   },
+   "n_events": 16,
+   "pooled_bss_vs_uniform": 0.9761054114583333
+  },
+  "fed": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.843318277320672,
+    "bss_vs_base_rate_ci95": [
+     0.6944348311104303,
+     0.9472013795946109
+    ],
+    "bss_vs_uniform": 0.8644815857142857,
+    "bss_vs_uniform_ci95": [
+     0.7389161560880049,
+     0.9568206989752863
+    ],
+    "ci95": [
+     0.010806506155816758,
+     0.06559968591772151
+    ],
+    "mean_brier": 0.03387960357142857,
+    "mean_brier_base_rate": 0.21623200838025072,
+    "n_events": 79
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.6777076716734141,
+    "bss_vs_uniform_ci95": [
+     0.5406463773987696,
+     0.7970299234827686
+    ],
+    "ci95": [
+     0.16290678810522147,
+     0.37186722995669186
+    ],
+    "mean_brier": 0.2595578520912383,
+    "n_events": 42
+   },
+   "n_events": 121,
+   "pooled_bss_vs_uniform": 0.7465608293308914
+  },
+  "macro": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6662568055233469,
+    "bss_vs_base_rate_ci95": [
+     0.5541660035243796,
+     0.7663998676049263
+    ],
+    "bss_vs_uniform": 0.6581951059694637,
+    "bss_vs_uniform_ci95": [
+     0.5299383297109364,
+     0.7687454542740644
+    ],
+    "ci95": [
+     0.05784873426980766,
+     0.11776903992337938
+    ],
+    "mean_brier": 0.08545122350763407,
+    "mean_brier_base_rate": 0.25603884939625865,
+    "n_events": 109
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.44701360115943567,
+    "bss_vs_uniform_ci95": [
+     0.3629751123149978,
+     0.5261846243557797
+    ],
+    "ci95": [
+     0.40050529914921973,
+     0.5367180403918231
+    ],
+    "mean_brier": 0.4661726411676933,
+    "n_events": 125
+   },
+   "n_events": 234,
+   "pooled_bss_vs_uniform": 0.4904039567952254
+  }
+ },
+ "calc_version": "1.0.0",
+ "counts": {
+  "active": 357,
+  "markets": 2827,
+  "scored_primary_events": 392,
+  "units": 442
+ },
+ "fomc_transcribed_at": "2026-10-09",
+ "freshness": {
+  "last_success": {
+   "analyze": "2026-12-05T08:04:58Z",
+   "backfill": "2026-12-05T16:37:10Z",
+   "check": "2026-12-05T08:05:00Z",
+   "discover": "2026-12-05T08:04:45Z",
+   "resolve": "2026-12-05T16:37:09Z"
+  },
+  "latest_observation_ts": 1796457851
+ },
+ "generated_at": "2026-12-05T16:37:10Z",
+ "headline": {
+  "14d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6340792415858157,
+    "bss_vs_base_rate_ci95": [
+     0.5204441073552584,
+     0.7332081503054324
+    ],
+    "bss_vs_uniform": 0.6868608405344656,
+    "bss_vs_uniform_ci95": [
+     0.5911900516983017,
+     0.7762576173021423
+    ],
+    "ci95": [
+     0.055975273651348655,
+     0.1023215625929626
+    ],
+    "mean_brier": 0.07828478986638361,
+    "mean_brier_base_rate": 0.2139391878330482,
+    "n_events": 143
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.3211458450178475,
+    "bss_vs_uniform_ci95": [
+     0.2566023082043658,
+     0.3872316554412898
+    ],
+    "ci95": [
+     0.509685208849809,
+     0.6221290818338252
+    ],
+    "mean_brier": 0.5663649098089287,
+    "n_events": 158
+   },
+   "n_events": 301,
+   "pooled_bss_vs_uniform": 0.3991694435797163
+  },
+  "24h": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6612960013979893,
+    "bss_vs_base_rate_ci95": [
+     0.572580303521474,
+     0.7463174350505912
+    ],
+    "bss_vs_uniform": 0.6730521186409713,
+    "bss_vs_uniform_ci95": [
+     0.5847171046401068,
+     0.7597534740943737
+    ],
+    "ci95": [
+     0.06016774741817932,
+     0.10397139533631934
+    ],
+    "mean_brier": 0.0817369703397572,
+    "mean_brier_base_rate": 0.24132272036091623,
+    "n_events": 202
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.3679081357868875,
+    "bss_vs_uniform_ci95": [
+     0.29740617308826367,
+     0.4348603176902658
+    ],
+    "ci95": [
+     0.47164997703216577,
+     0.5875666006587983
+    ],
+    "mean_brier": 0.5270001894808106,
+    "n_events": 166
+   },
+   "n_events": 368,
+   "pooled_bss_vs_uniform": 0.44948412495533807
+  },
+  "30d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.7117470017530692,
+    "bss_vs_base_rate_ci95": [
+     0.5617862989624294,
+     0.8385808841903888
+    ],
+    "bss_vs_uniform": 0.772362332068725,
+    "bss_vs_uniform_ci95": [
+     0.6572606454474097,
+     0.8733315315585208
+    ],
+    "ci95": [
+     0.031746221821036105,
+     0.08571693682299843
+    ],
+    "mean_brier": 0.05690941698281877,
+    "mean_brier_base_rate": 0.19742870786748085,
+    "n_events": 91
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.324527182108557,
+    "bss_vs_uniform_ci95": [
+     0.21637652149721442,
+     0.43191766243974195
+    ],
+    "ci95": [
+     0.466091874046502,
+     0.6522656499279733
+    ],
+    "mean_brier": 0.5580694199418353,
+    "n_events": 80
+   },
+   "n_events": 171,
+   "pooled_bss_vs_uniform": 0.4392012717506403
+  },
+  "3d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6320776985121832,
+    "bss_vs_base_rate_ci95": [
+     0.5493727185206394,
+     0.7092095812957825
+    ],
+    "bss_vs_uniform": 0.6470227837564788,
+    "bss_vs_uniform_ci95": [
+     0.5617320282454649,
+     0.7250088527008423
+    ],
+    "ci95": [
+     0.06886691934422579,
+     0.1096156632207645
+    ],
+    "mean_brier": 0.08824430406088031,
+    "mean_brier_base_rate": 0.2398449447180423,
+    "n_events": 196
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.36429691227048344,
+    "bss_vs_uniform_ci95": [
+     0.2950368471192889,
+     0.43089040584727645
+    ],
+    "ci95": [
+     0.4734449580296286,
+     0.5881925507932456
+    ],
+    "mean_brier": 0.5299616000972399,
+    "n_events": 163
+   },
+   "n_events": 359,
+   "pooled_bss_vs_uniform": 0.4392268584950523
+  },
+  "7d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.5977200001743074,
+    "bss_vs_base_rate_ci95": [
+     0.48709343271545924,
+     0.6930994862310345
+    ],
+    "bss_vs_uniform": 0.6237927559908609,
+    "bss_vs_uniform_ci95": [
+     0.5231388685569985,
+     0.7188036145887446
+    ],
+    "ci95": [
+     0.07034068617183742,
+     0.11924803999579124
+    ],
+    "mean_brier": 0.09405181100228475,
+    "mean_brier_base_rate": 0.2337968853610353,
+    "n_events": 165
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.33480567997335264,
+    "bss_vs_uniform_ci95": [
+     0.262993544753661,
+     0.401741463050035
+    ],
+    "ci95": [
+     0.49873526667122414,
+     0.6155697999552833
+    ],
+    "mean_brier": 0.554676877956237,
+    "n_events": 163
+   },
+   "n_events": 328,
+   "pooled_bss_vs_uniform": 0.40209024274384364
+  },
+  "final": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.7653376395730586,
+    "bss_vs_base_rate_ci95": [
+     0.6841005005720957,
+     0.8342599759920426
+    ],
+    "bss_vs_uniform": 0.7749399694695993,
+    "bss_vs_uniform_ci95": [
+     0.6962768812990379,
+     0.841236055287331
+    ],
+    "ci95": [
+     0.039733466203244416,
+     0.07595378676542079
+    ],
+    "mean_brier": 0.056265007632600166,
+    "mean_brier_base_rate": 0.23977005741454396,
+    "n_events": 216
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.5030703797817779,
+    "bss_vs_uniform_ci95": [
+     0.43187787332812855,
+     0.570865377913155
+    ],
+    "ci95": [
+     0.3575085732468959,
+     0.47487275798806683
+    ],
+    "mean_brier": 0.41420964032211777,
+    "n_events": 167
+   },
+   "n_events": 383,
+   "pooled_bss_vs_uniform": 0.5790584524388389
+  }
+ },
+ "movers_24h": [
+  {
+   "category": "macro",
+   "current_p": 0.086,
+   "current_ts": 1796457701,
+   "d24h": {
+    "past_p": 0.3565,
+    "past_ts": 1796371214,
+    "pp_change": -27.05,
+    "relative_change_pct": -75.88
+   },
+   "d7d": {
+    "past_p": 0.3595,
+    "past_ts": 1795852822,
+    "pp_change": -27.35,
+    "relative_change_pct": -76.08
+   },
+   "end_ts": 1799971200,
+   "event_id": "182146",
+   "event_title": "2026 World GDP Growth",
+   "flag_24h": true,
+   "flag_7d": true,
+   "label": "3.1%",
+   "liquidity": 1746.01673,
+   "market_id": "1245863",
+   "question": "Will world GDP growth be 3.1% in 2026?",
+   "relevance": "medium",
+   "subcategory": "gdp",
+   "url": "https://polymarket.com/event/2026-world-gdp-growth",
+   "volume": 35749.041112,
+   "volume_24h": 1671.376546
+  },
+  {
+   "category": "macro",
+   "current_p": 0.14,
+   "current_ts": 1796488626,
+   "d24h": {
+    "past_p": 0.295,
+    "past_ts": 1796400049,
+    "pp_change": -15.5,
+    "relative_change_pct": -52.54
+   },
+   "d7d": {
+    "past_p": 0.6,
+    "past_ts": 1795878021,
+    "pp_change": -46.0,
+    "relative_change_pct": -76.67
+   },
+   "end_ts": 1798779540,
+   "event_id": "79123",
+   "event_title": "How low will 10-year Treasury yield get before 2027?",
+   "flag_24h": true,
+   "flag_7d": true,
+   "label": "Below 4.8%",
+   "liquidity": 127.5733,
+   "market_id": "6069585",
+   "question": "Will the 10-year Treasury yield dip below 4.8% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-10-year-treasury-yield-get-before-2027",
+   "volume": 63450.31044999999,
+   "volume_24h": 150.45
+  },
+  {
+   "category": "macro",
+   "current_p": 0.0305,
+   "current_ts": 1796457701,
+   "d24h": {
+    "past_p": 0.1705,
+    "past_ts": 1796371214,
+    "pp_change": -14.0,
+    "relative_change_pct": -82.11
+   },
+   "d7d": {
+    "past_p": 0.006,
+    "past_ts": 1795852822,
+    "pp_change": 2.45,
+    "relative_change_pct": null
+   },
+   "end_ts": 1800507540,
+   "event_id": "183657",
+   "event_title": "South Africa Annual Inflation 2026",
+   "flag_24h": true,
+   "flag_7d": false,
+   "label": "4.1-4.4%",
+   "liquidity": 12246.75178,
+   "market_id": "1250462",
+   "question": "Will South African inflation be between 4.1% and 4.4% in 2026?",
+   "relevance": "medium",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/south-africa-annual-inflation-2026",
+   "volume": 9148.945145,
+   "volume_24h": 742.313654
+  },
+  {
+   "category": "macro",
+   "current_p": 0.17,
+   "current_ts": 1796457851,
+   "d24h": {
+    "past_p": 0.28,
+    "past_ts": 1796371382,
+    "pp_change": -11.0,
+    "relative_change_pct": -39.29
+   },
+   "d7d": {
+    "past_p": 0.125,
+    "past_ts": 1795852983,
+    "pp_change": 4.5,
+    "relative_change_pct": 36.0
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "flag_24h": true,
+   "flag_7d": false,
+   "label": "0.4%",
+   "liquidity": 905.2869,
+   "market_id": "7359610",
+   "question": "Will Core PCE MoM be 0.4% in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 1194.2420430000002,
+   "volume_24h": 463.86482900000004
+  },
+  {
+   "category": "macro",
+   "current_p": 0.365,
+   "current_ts": 1796457850,
+   "d24h": {
+    "past_p": 0.27,
+    "past_ts": 1796371382,
+    "pp_change": 9.5,
+    "relative_change_pct": 35.19
+   },
+   "d7d": {
+    "past_p": 0.195,
+    "past_ts": 1795852983,
+    "pp_change": 17.0,
+    "relative_change_pct": 87.18
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "3.4%",
+   "liquidity": 845.0324,
+   "market_id": "7359670",
+   "question": "Will Core PCE YoY be 3.4% in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 1073.2603190000002,
+   "volume_24h": 192.35837700000002
+  },
+  {
+   "category": "fed",
+   "current_p": 0.525,
+   "current_ts": 1796457792,
+   "d24h": {
+    "past_p": 0.615,
+    "past_ts": 1796371382,
+    "pp_change": -9.0,
+    "relative_change_pct": -14.63
+   },
+   "d7d": {
+    "past_p": 0.485,
+    "past_ts": 1795852983,
+    "pp_change": 4.0,
+    "relative_change_pct": 8.25
+   },
+   "end_ts": 1805342340,
+   "event_id": "1267895",
+   "event_title": "Fed Decision in March?",
+   "flag_24h": false,
+   "flag_7d": false,
+   "label": "25 bps increase",
+   "liquidity": 44153.4814,
+   "market_id": "6322992",
+   "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+   "relevance": "high",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-march-2027",
+   "volume": 263960.700539,
+   "volume_24h": 19409.160152000004
+  },
+  {
+   "category": "macro",
+   "current_p": 0.153,
+   "current_ts": 1796457701,
+   "d24h": {
+    "past_p": 0.065,
+    "past_ts": 1796371214,
+    "pp_change": 8.8,
+    "relative_change_pct": 135.38
+   },
+   "d7d": {
+    "past_p": 0.047,
+    "past_ts": 1795852822,
+    "pp_change": 10.6,
+    "relative_change_pct": 225.53
+   },
+   "end_ts": 1799971200,
+   "event_id": "182146",
+   "event_title": "2026 World GDP Growth",
+   "flag_24h": false,
+   "flag_7d": false,
+   "label": "3.3%",
+   "liquidity": 777.3613,
+   "market_id": "1245865",
+   "question": "Will world GDP growth be 3.3% in 2026?",
+   "relevance": "medium",
+   "subcategory": "gdp",
+   "url": "https://polymarket.com/event/2026-world-gdp-growth",
+   "volume": 5665.892235,
+   "volume_24h": 132.16517299999998
+  },
+  {
+   "category": "fed",
+   "current_p": 0.535,
+   "current_ts": 1796457732,
+   "d24h": {
+    "past_p": 0.62,
+    "past_ts": 1796371213,
+    "pp_change": -8.5,
+    "relative_change_pct": -13.71
+   },
+   "d7d": {
+    "past_p": 0.535,
+    "past_ts": 1795852820,
+    "pp_change": 0.0,
+    "relative_change_pct": 0.0
+   },
+   "end_ts": 1801112340,
+   "event_id": "770451",
+   "event_title": "Fed Decision in January?",
+   "flag_24h": false,
+   "flag_7d": false,
+   "label": "25 bps increase",
+   "liquidity": 97937.041,
+   "market_id": "3215013",
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "relevance": "high",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+   "volume": 1945726.0168120004,
+   "volume_24h": 98322.04097100001
+  },
+  {
+   "category": "fed",
+   "current_p": 0.415,
+   "current_ts": 1796457793,
+   "d24h": {
+    "past_p": 0.335,
+    "past_ts": 1796371382,
+    "pp_change": 8.0,
+    "relative_change_pct": 23.88
+   },
+   "d7d": {
+    "past_p": 0.425,
+    "past_ts": 1795852983,
+    "pp_change": -1.0,
+    "relative_change_pct": -2.35
+   },
+   "end_ts": 1805342340,
+   "event_id": "1267895",
+   "event_title": "Fed Decision in March?",
+   "flag_24h": false,
+   "flag_7d": false,
+   "label": "No change",
+   "liquidity": 52100.7288,
+   "market_id": "6322991",
+   "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+   "relevance": "high",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-march-2027",
+   "volume": 138036.606218,
+   "volume_24h": 14927.712155
+  },
+  {
+   "category": "macro",
+   "current_p": 0.0495,
+   "current_ts": 1796457701,
+   "d24h": {
+    "past_p": 0.1275,
+    "past_ts": 1796371215,
+    "pp_change": -7.8,
+    "relative_change_pct": -61.18
+   },
+   "d7d": {
+    "past_p": 0.1385,
+    "past_ts": 1795852824,
+    "pp_change": -8.9,
+    "relative_change_pct": -64.26
+   },
+   "end_ts": 1799971200,
+   "event_id": "182146",
+   "event_title": "2026 World GDP Growth",
+   "flag_24h": false,
+   "flag_7d": false,
+   "label": "3.0%",
+   "liquidity": 1716.91681,
+   "market_id": "1245862",
+   "question": "Will world GDP growth be 3.0% in 2026?",
+   "relevance": "medium",
+   "subcategory": "gdp",
+   "url": "https://polymarket.com/event/2026-world-gdp-growth",
+   "volume": 16744.491514999998,
+   "volume_24h": 1710.30512
+  }
+ ],
+ "movers_7d": [
+  {
+   "category": "macro",
+   "current_p": 0.14,
+   "current_ts": 1796488626,
+   "d24h": {
+    "past_p": 0.295,
+    "past_ts": 1796400049,
+    "pp_change": -15.5,
+    "relative_change_pct": -52.54
+   },
+   "d7d": {
+    "past_p": 0.6,
+    "past_ts": 1795878021,
+    "pp_change": -46.0,
+    "relative_change_pct": -76.67
+   },
+   "end_ts": 1798779540,
+   "event_id": "79123",
+   "event_title": "How low will 10-year Treasury yield get before 2027?",
+   "flag_24h": true,
+   "flag_7d": true,
+   "label": "Below 4.8%",
+   "liquidity": 127.5733,
+   "market_id": "6069585",
+   "question": "Will the 10-year Treasury yield dip below 4.8% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-10-year-treasury-yield-get-before-2027",
+   "volume": 63450.31044999999,
+   "volume_24h": 150.45
+  },
+  {
+   "category": "macro",
+   "current_p": 0.215,
+   "current_ts": 1796488628,
+   "d24h": {
+    "past_p": 0.22,
+    "past_ts": 1796400048,
+    "pp_change": -0.5,
+    "relative_change_pct": -2.27
+   },
+   "d7d": {
+    "past_p": 0.66,
+    "past_ts": 1795878019,
+    "pp_change": -44.5,
+    "relative_change_pct": -67.42
+   },
+   "end_ts": 1798675200,
+   "event_id": "956930",
+   "event_title": "How low will 30-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 5.20%",
+   "liquidity": 1333.4814,
+   "market_id": "4178740",
+   "question": "Will the 30-year Treasury yield dip below 5.20% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-30-year-treasury-yield-get-before-2027",
+   "volume": 37745.160957,
+   "volume_24h": 340.56
+  },
+  {
+   "category": "macro",
+   "current_p": 0.05,
+   "current_ts": 1796488626,
+   "d24h": {
+    "past_p": 0.11,
+    "past_ts": 1796400051,
+    "pp_change": -6.0,
+    "relative_change_pct": -54.55
+   },
+   "d7d": {
+    "past_p": 0.44,
+    "past_ts": 1795878025,
+    "pp_change": -39.0,
+    "relative_change_pct": -88.64
+   },
+   "end_ts": 1798675200,
+   "event_id": "79123",
+   "event_title": "How low will 10-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 4.7%",
+   "liquidity": 3197.2249,
+   "market_id": "4797668",
+   "question": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-10-year-treasury-yield-get-before-2027",
+   "volume": 34816.993407,
+   "volume_24h": 64.0
+  },
+  {
+   "category": "macro",
+   "current_p": 0.13,
+   "current_ts": 1796488628,
+   "d24h": {
+    "past_p": 0.155,
+    "past_ts": 1796400052,
+    "pp_change": -2.5,
+    "relative_change_pct": -16.13
+   },
+   "d7d": {
+    "past_p": 0.505,
+    "past_ts": 1795878026,
+    "pp_change": -37.5,
+    "relative_change_pct": -74.26
+   },
+   "end_ts": 1798675200,
+   "event_id": "956930",
+   "event_title": "How low will 30-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 5.15%",
+   "liquidity": 1716.9293,
+   "market_id": "4178739",
+   "question": "Will the 30-year Treasury yield dip below 5.15% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-30-year-treasury-yield-get-before-2027",
+   "volume": 41916.289747,
+   "volume_24h": 49.87
+  },
+  {
+   "category": "macro",
+   "current_p": 0.055,
+   "current_ts": 1796488621,
+   "d24h": {
+    "past_p": 0.115,
+    "past_ts": 1796400051,
+    "pp_change": -6.0,
+    "relative_change_pct": -52.17
+   },
+   "d7d": {
+    "past_p": 0.425,
+    "past_ts": 1795878024,
+    "pp_change": -37.0,
+    "relative_change_pct": -87.06
+   },
+   "end_ts": 1798779540,
+   "event_id": "1116515",
+   "event_title": "How low will 2-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 4.40%",
+   "liquidity": 1711.88436,
+   "market_id": "5194899",
+   "question": "Will the 2-year Treasury yield dip below 4.40% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-2-year-treasury-yield-get-before-2027",
+   "volume": 8014.522491000001,
+   "volume_24h": 250.0173
+  },
+  {
+   "category": "macro",
+   "current_p": 0.065,
+   "current_ts": 1796488628,
+   "d24h": {
+    "past_p": 0.125,
+    "past_ts": 1796400049,
+    "pp_change": -6.0,
+    "relative_change_pct": -48.0
+   },
+   "d7d": {
+    "past_p": 0.405,
+    "past_ts": 1795878020,
+    "pp_change": -34.0,
+    "relative_change_pct": -83.95
+   },
+   "end_ts": 1798675200,
+   "event_id": "956930",
+   "event_title": "How low will 30-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 5.10%",
+   "liquidity": 2415.941,
+   "market_id": "4178738",
+   "question": "Will the 30-year Treasury yield dip below 5.10% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-30-year-treasury-yield-get-before-2027",
+   "volume": 41415.900877,
+   "volume_24h": 558.041112
+  },
+  {
+   "category": "macro",
+   "current_p": 0.125,
+   "current_ts": 1796488628,
+   "d24h": {
+    "past_p": 0.145,
+    "past_ts": 1796400050,
+    "pp_change": -2.0,
+    "relative_change_pct": -13.79
+   },
+   "d7d": {
+    "past_p": 0.435,
+    "past_ts": 1795878022,
+    "pp_change": -31.0,
+    "relative_change_pct": -71.26
+   },
+   "end_ts": 1798779540,
+   "event_id": "956932",
+   "event_title": "How low will 5-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 4.55%",
+   "liquidity": 889.0267,
+   "market_id": "6071858",
+   "question": "Will the 5-year Treasury yield dip below 4.55% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-5-year-treasury-yield-get-before-2027",
+   "volume": 23446.261576,
+   "volume_24h": 87.69333400000001
+  },
+  {
+   "category": "macro",
+   "current_p": 0.1,
+   "current_ts": 1796488628,
+   "d24h": {
+    "past_p": 0.15,
+    "past_ts": 1796400051,
+    "pp_change": -5.0,
+    "relative_change_pct": -33.33
+   },
+   "d7d": {
+    "past_p": 0.38,
+    "past_ts": 1795878025,
+    "pp_change": -28.0,
+    "relative_change_pct": -73.68
+   },
+   "end_ts": 1798675200,
+   "event_id": "956932",
+   "event_title": "How low will 5-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 4.50%",
+   "liquidity": 2762.0734,
+   "market_id": "4178758",
+   "question": "Will the 5-year Treasury yield dip below 4.50% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-5-year-treasury-yield-get-before-2027",
+   "volume": 42547.369554000004,
+   "volume_24h": 1072.899951
+  },
+  {
+   "category": "macro",
+   "current_p": 0.086,
+   "current_ts": 1796457701,
+   "d24h": {
+    "past_p": 0.3565,
+    "past_ts": 1796371214,
+    "pp_change": -27.05,
+    "relative_change_pct": -75.88
+   },
+   "d7d": {
+    "past_p": 0.3595,
+    "past_ts": 1795852822,
+    "pp_change": -27.35,
+    "relative_change_pct": -76.08
+   },
+   "end_ts": 1799971200,
+   "event_id": "182146",
+   "event_title": "2026 World GDP Growth",
+   "flag_24h": true,
+   "flag_7d": true,
+   "label": "3.1%",
+   "liquidity": 1746.01673,
+   "market_id": "1245863",
+   "question": "Will world GDP growth be 3.1% in 2026?",
+   "relevance": "medium",
+   "subcategory": "gdp",
+   "url": "https://polymarket.com/event/2026-world-gdp-growth",
+   "volume": 35749.041112,
+   "volume_24h": 1671.376546
+  },
+  {
+   "category": "macro",
+   "current_p": 0.1,
+   "current_ts": 1796488628,
+   "d24h": {
+    "past_p": 0.155,
+    "past_ts": 1796400049,
+    "pp_change": -5.5,
+    "relative_change_pct": -35.48
+   },
+   "d7d": {
+    "past_p": 0.325,
+    "past_ts": 1795878020,
+    "pp_change": -22.5,
+    "relative_change_pct": -69.23
+   },
+   "end_ts": 1798675200,
+   "event_id": "956932",
+   "event_title": "How low will 5-year Treasury yield get before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "Below 4.45%",
+   "liquidity": 2488.7354,
+   "market_id": "4178757",
+   "question": "Will the 5-year Treasury yield dip below 4.45% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-5-year-treasury-yield-get-before-2027",
+   "volume": 62462.41267300001,
+   "volume_24h": 433.487937
+  }
+ ],
+ "recently_resolved": [
+  {
+   "brier": {
+    "14d": 0.07022500000000001,
+    "24h": 0.030624999999999996,
+    "3d": 0.04202499999999999,
+    "7d": 0.0529,
+    "final": 0.07022500000000001
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357781",
+   "event_title": "How many jobs added in November?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "75k to 100k",
+   "market_id": "6937533",
+   "quality": "B",
+   "question": "Will the US add between 75k and 100k jobs in November?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+   "volume": 11374.345704,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.021025,
+    "24h": 0.015625,
+    "3d": 0.019600000000000003,
+    "7d": 0.0144,
+    "final": 0.038025
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357781",
+   "event_title": "How many jobs added in November?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "100k to 125k",
+   "market_id": "6937537",
+   "quality": "B",
+   "question": "Will the US add between 100k and 125k jobs in November?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+   "volume": 5695.018782,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.009025,
+    "24h": 0.018225,
+    "3d": 0.0225,
+    "7d": 0.010000000000000002,
+    "final": 0.007225000000000001
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357781",
+   "event_title": "How many jobs added in November?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "125k to 150k",
+   "market_id": "6937543",
+   "quality": "B",
+   "question": "Will the US add between 125k and 150k jobs in November?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+   "volume": 6643.838944999999,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.034225,
+    "24h": 0.050625,
+    "3d": 0.0529,
+    "7d": 0.0484,
+    "final": 0.04202499999999999
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357781",
+   "event_title": "How many jobs added in November?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "150k+",
+   "market_id": "6937546",
+   "quality": "B",
+   "question": "Will the US add at least 150k jobs in November?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+   "volume": 6481.074761999999,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.0010562500000000001,
+    "24h": 0.0034809999999999997,
+    "3d": 0.0011560000000000001,
+    "7d": 0.001024,
+    "final": 0.00245025
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.9%",
+   "market_id": "6937474",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be 3.9%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 6143.137859,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.6889,
+    "24h": 0.5476,
+    "3d": 0.5929,
+    "7d": 0.7140249999999999,
+    "final": 0.4623999999999999
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.0%",
+   "market_id": "6937478",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be 4.0%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 16381.585213,
+   "winner": "Yes"
+  },
+  {
+   "brier": {
+    "14d": 0.11560000000000002,
+    "24h": 0.148225,
+    "3d": 0.12249999999999998,
+    "7d": 0.148225,
+    "final": 0.140625
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.1%",
+   "market_id": "6937481",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be 4.1%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 21071.279922,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.093025,
+    "24h": 0.0529,
+    "3d": 0.08702499999999999,
+    "7d": 0.0961,
+    "final": 0.0625
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.2%",
+   "market_id": "6937485",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be 4.2%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 13225.509854000002,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.007225000000000001,
+    "24h": 0.002025,
+    "3d": 0.004900000000000001,
+    "7d": 0.0121,
+    "final": 0.00048399999999999995
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.3%",
+   "market_id": "6937488",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be 4.3%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 10839.454559999998,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 4.9000000000000005e-05,
+    "24h": 0.00012099999999999999,
+    "3d": 0.00019600000000000002,
+    "7d": 0.00015625000000000003,
+    "final": 0.0001
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.4%",
+   "market_id": "6937494",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be 4.4%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 5008.759881,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 3.0249999999999997e-05,
+    "24h": 2.5e-07,
+    "3d": 2.25e-06,
+    "7d": 3.0249999999999997e-05,
+    "final": 1e-06
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.5%",
+   "market_id": "6937499",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be 4.5%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 2129.3445,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 3.6e-05,
+    "24h": 2.25e-06,
+    "3d": 2.25e-06,
+    "7d": 3.6e-05,
+    "final": 1e-06
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22654.6%",
+   "market_id": "6937503",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be \u22654.6%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 2401.510877,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.7055999999999999,
+    "24h": 0.765625,
+    "3d": 0.765625,
+    "7d": 0.7744,
+    "final": 0.7055999999999999
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357781",
+   "event_title": "How many jobs added in November?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "<25k",
+   "market_id": "6937523",
+   "quality": "B",
+   "question": "Will the US add less than 25k jobs in November?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+   "volume": 10204.079238999999,
+   "winner": "Yes"
+  },
+  {
+   "brier": {
+    "14d": 0.0064,
+    "24h": 0.006806250000000001,
+    "3d": 0.003721,
+    "7d": 0.005929,
+    "final": 0.00297025
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357781",
+   "event_title": "How many jobs added in November?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "25k to 50k",
+   "market_id": "6937526",
+   "quality": "B",
+   "question": "Will the US add between 25k and 50k jobs in November?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+   "volume": 3105.0874389999994,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.009025,
+    "24h": 0.011024999999999998,
+    "3d": 0.015625,
+    "7d": 0.016900000000000002,
+    "final": 0.004422250000000001
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357781",
+   "event_title": "How many jobs added in November?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "50k to 75k",
+   "market_id": "6937529",
+   "quality": "B",
+   "question": "Will the US add between 50k and 75k jobs in November?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+   "volume": 3449.11194,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 8.099999999999999e-05,
+    "24h": 9e-06,
+    "3d": 8.099999999999999e-05,
+    "7d": 4.225e-05,
+    "final": 0.00015625000000000003
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796391000,
+   "event_id": "1357780",
+   "event_title": "November Unemployment Rate",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22643.8%",
+   "market_id": "6937472",
+   "quality": "B",
+   "question": "Will the November 2026 unemployment rate be \u22643.8%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "unemployment",
+   "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+   "volume": 6166.51897,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.000144,
+    "24h": 1e-06,
+    "30d": 0.00207025,
+    "3d": 1.2250000000000001e-05,
+    "7d": 2.0249999999999998e-05,
+    "final": 2.25e-06
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "812904",
+   "event_title": "Lisa Cook officially out as Fed Governor by...?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "November 30",
+   "market_id": "3409508",
+   "quality": "B",
+   "question": "Lisa Cook out as Fed Governor by November 30?",
+   "relevance": "high",
+   "status": "final",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/lisa-cook-officially-out-as-fed-governor-byptptpt-20260807214943167",
+   "volume": 2714.431966,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.003025,
+    "24h": 0.00030625000000000004,
+    "3d": 0.0011222500000000002,
+    "7d": 0.0035402499999999996,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1310113",
+   "event_title": "How low will 5-year Treasury yield get in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Below 4.59%",
+   "market_id": "6655982",
+   "quality": "B",
+   "question": "Will the 5-year Treasury yield dip below 4.59% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-5-year-treasury-yield-get-in-november",
+   "volume": 5797.298465999998,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.0012250000000000002,
+    "24h": 0.00013225,
+    "3d": 0.000144,
+    "7d": 0.000225,
+    "final": 2.0249999999999998e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1310113",
+   "event_title": "How low will 5-year Treasury yield get in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Below 4.33%",
+   "market_id": "6655993",
+   "quality": "B",
+   "question": "Will the 5-year Treasury yield dip below 4.33% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-5-year-treasury-yield-get-in-november",
+   "volume": 1177.247817,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.06760000000000001,
+    "24h": 0.000256,
+    "3d": 0.00011025000000000001,
+    "7d": 0.0009609999999999999,
+    "final": 2.0249999999999998e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1302869",
+   "event_title": "How high will 2-year Treasury yield go in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "5.02%",
+   "market_id": "6594273",
+   "quality": "B",
+   "question": "Will the 2-year Treasury yield hit 5.02% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-high-will-2-year-treasury-yield-go-in-november",
+   "volume": 3717.150507,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.0010562500000000001,
+    "24h": 0.01221025,
+    "3d": 0.00012099999999999999,
+    "7d": 0.000676,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1310072",
+   "event_title": "How low will 2-year Treasury yield get in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Below 4.44%",
+   "market_id": "6655736",
+   "quality": "B",
+   "question": "Will the 2-year Treasury yield dip below 4.44% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-2-year-treasury-yield-get-in-november",
+   "volume": 2928.1813220000004,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.007140250000000001,
+    "24h": 0.00024024999999999999,
+    "3d": 0.00011025000000000001,
+    "7d": 0.00075625,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1310072",
+   "event_title": "How low will 2-year Treasury yield get in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Below 4.41%",
+   "market_id": "6655738",
+   "quality": "B",
+   "question": "Will the 2-year Treasury yield dip below 4.41% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-2-year-treasury-yield-get-in-november",
+   "volume": 2066.119035,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.005112249999999999,
+    "24h": 0.00012099999999999999,
+    "3d": 0.00012099999999999999,
+    "7d": 0.0011560000000000001,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1310072",
+   "event_title": "How low will 2-year Treasury yield get in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Below 4.38%",
+   "market_id": "6655742",
+   "quality": "B",
+   "question": "Will the 2-year Treasury yield dip below 4.38% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-2-year-treasury-yield-get-in-november",
+   "volume": 1810.611884,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.001444,
+    "24h": 0.00013225,
+    "3d": 0.00013225,
+    "7d": 0.00030625000000000004,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1310072",
+   "event_title": "How low will 2-year Treasury yield get in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Below 4.35%",
+   "market_id": "6655744",
+   "quality": "B",
+   "question": "Will the 2-year Treasury yield dip below 4.35% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-2-year-treasury-yield-get-in-november",
+   "volume": 1384.867305,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.001444,
+    "24h": 7.225000000000001e-05,
+    "3d": 0.0013322499999999999,
+    "7d": 0.00038025,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796101140,
+   "event_id": "1310072",
+   "event_title": "How low will 2-year Treasury yield get in November?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Below 4.32%",
+   "market_id": "6655749",
+   "quality": "B",
+   "question": "Will the 2-year Treasury yield dip below 4.32% in November?",
+   "relevance": "low",
+   "status": "final",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-low-will-2-year-treasury-yield-get-in-november",
+   "volume": 1159.688948,
+   "winner": "No"
+  }
+ ],
+ "rules_version": "1.2.0",
+ "upcoming": [
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0675,
+   "end_ts": 1796831940,
+   "event_id": "770454",
+   "event_title": "How many dissent at the December Fed meeting?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "2",
+   "market_id": "3215056",
+   "quality": null,
+   "question": "Will two people dissent the December Fed decision?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473",
+   "volume": 11616.899567999999,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.054,
+   "end_ts": 1796831940,
+   "event_id": "770454",
+   "event_title": "How many dissent at the December Fed meeting?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "3",
+   "market_id": "3215057",
+   "quality": null,
+   "question": "Will three people dissent the December Fed decision?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473",
+   "volume": 6705.932325,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.015,
+   "end_ts": 1796831940,
+   "event_id": "770454",
+   "event_title": "How many dissent at the December Fed meeting?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "4+",
+   "market_id": "3215058",
+   "quality": null,
+   "question": "Will four or more people dissent the December Fed decision?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473",
+   "volume": 9555.518277000001,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0005,
+   "end_ts": 1796860740,
+   "event_id": "770450",
+   "event_title": "Fed Decision in December?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "50+ bps decrease",
+   "market_id": "3215005",
+   "quality": null,
+   "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+   "volume": 14682830.159409998,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0025,
+   "end_ts": 1796860740,
+   "event_id": "770450",
+   "event_title": "Fed Decision in December?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "25 bps decrease",
+   "market_id": "3215006",
+   "quality": null,
+   "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+   "volume": 21931140.843875002,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0185,
+   "end_ts": 1796860740,
+   "event_id": "770450",
+   "event_title": "Fed Decision in December?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "No change",
+   "market_id": "3215007",
+   "quality": null,
+   "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+   "volume": 27576936.757292002,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.9665,
+   "end_ts": 1796860740,
+   "event_id": "770450",
+   "event_title": "Fed Decision in December?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "25 bps increase",
+   "market_id": "3215008",
+   "quality": null,
+   "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+   "volume": 22254942.132005002,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0135,
+   "end_ts": 1796860740,
+   "event_id": "770450",
+   "event_title": "Fed Decision in December?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "50+ bps increase",
+   "market_id": "3215009",
+   "quality": null,
+   "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+   "volume": 19810085.653908,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.9785,
+   "end_ts": 1796860740,
+   "event_id": "955999",
+   "event_title": "Fed decisions (Sep\u2013Dec)",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Hike\u2013Pause\u2013Hike",
+   "market_id": "4170752",
+   "quality": null,
+   "question": "Will the Fed Hike\u2013Pause\u2013Hike in the next three decisions (Sep\u2013Oct\u2013Dec)?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/fed-decisions-sepdec",
+   "volume": 367882.68349299993,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0155,
+   "end_ts": 1796860740,
+   "event_id": "955999",
+   "event_title": "Fed decisions (Sep\u2013Dec)",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Hike\u2013Pause\u2013Pause",
+   "market_id": "4170753",
+   "quality": null,
+   "question": "Will the Fed Hike\u2013Pause\u2013Pause in the next three decisions (Sep\u2013Oct\u2013Dec)?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/fed-decisions-sepdec",
+   "volume": 391007.68733100005,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.005,
+   "end_ts": 1796860740,
+   "event_id": "955999",
+   "event_title": "Fed decisions (Sep\u2013Dec)",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "Other",
+   "market_id": "4170760",
+   "quality": null,
+   "question": "Will the Fed decide differently in the next three decisions (Sep\u2013Oct\u2013Dec)?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/fed-decisions-sepdec",
+   "volume": 102904.11455000003,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.982,
+   "end_ts": 1796878740,
+   "event_id": "1034268",
+   "event_title": "Another Fed rate hike in 2026?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": null,
+   "market_id": "4620900",
+   "quality": null,
+   "question": "Another Fed rate hike in 2026?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "fomc_decision",
+   "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
+   "volume": 3500857.080147,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.66,
+   "end_ts": 1796878740,
+   "event_id": "770454",
+   "event_title": "How many dissent at the December Fed meeting?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "0",
+   "market_id": "3215054",
+   "quality": null,
+   "question": "Will no one dissent the December Fed decision?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473",
+   "volume": 47863.033156,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.1865,
+   "end_ts": 1796878740,
+   "event_id": "770454",
+   "event_title": "How many dissent at the December Fed meeting?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "1",
+   "market_id": "3215055",
+   "quality": null,
+   "question": "Will one person dissent the December Fed decision?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473",
+   "volume": 13722.66665,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.15,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22640.1%",
+   "market_id": "6971953",
+   "quality": null,
+   "question": "Will November 2026 Core CPI MoM be 0.1% or lower?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 3896.466405,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.37,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.2%",
+   "market_id": "6971954",
+   "quality": null,
+   "question": "Will November 2026 Core CPI MoM be 0.2%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 3891.7613439999996,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.39,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.3%",
+   "market_id": "6971955",
+   "quality": null,
+   "question": "Will November 2026 Core CPI MoM be 0.3%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 2863.675564,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.085,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.4%",
+   "market_id": "6971956",
+   "quality": null,
+   "question": "Will November 2026 Core CPI MoM be 0.4%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 1602.66461,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.013,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.5%",
+   "market_id": "6971958",
+   "quality": null,
+   "question": "Will November 2026 Core CPI MoM be 0.5%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 419.58478599999995,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.006,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.6%",
+   "market_id": "6971960",
+   "quality": null,
+   "question": "Will November 2026 Core CPI MoM be 0.6%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 448.0524,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0015,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.7%+",
+   "market_id": "6971962",
+   "quality": null,
+   "question": "Will November 2026 Core CPI MoM be 0.7% or higher?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 403.579,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0015,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22642.3%",
+   "market_id": "6971957",
+   "quality": null,
+   "question": "Will November 2026 Core CPI YoY be 2.3% or lower?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 1227.349043,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0015,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.4%",
+   "market_id": "6971959",
+   "quality": null,
+   "question": "Will November 2026 Core CPI YoY be 2.4%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 602.0563639999999,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0015,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.5%",
+   "market_id": "6971961",
+   "quality": null,
+   "question": "Will November 2026 Core CPI YoY be 2.5%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 1099.249529,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0045,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.6%",
+   "market_id": "6971963",
+   "quality": null,
+   "question": "Will November 2026 Core CPI YoY be 2.6%?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 3286.981917,
+   "winner": null
+  }
+ ]
+}
