@@ -1,0 +1,2277 @@
+{
+ "awaiting_resolution": [
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.005,
+   "end_ts": 1796166000,
+   "event_id": "1468063",
+   "event_title": "Ethereum ETF Flows on November 1?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": null,
+   "market_id": "7390974",
+   "quality": null,
+   "question": "Ethereum ETF Flows on November 1?",
+   "relevance": "low",
+   "status": "unresolved",
+   "subcategory": "etf_flows",
+   "url": "https://polymarket.com/event/ethereum-etf-flows-on-november-1-2026",
+   "volume": 10.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.53,
+   "end_ts": 1774915200,
+   "event_id": "218007",
+   "event_title": "Judy Shelton Fed Chair Nomination Odds above ___  by March 31?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": ">5%",
+   "market_id": "1400258",
+   "quality": null,
+   "question": "Judy Shelton Fed Chair Nomination Odds >5% by March 31?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/judy-shelton-fed-chair-nomination-odds-above-by-march-31",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.195,
+   "end_ts": 1774915200,
+   "event_id": "218007",
+   "event_title": "Judy Shelton Fed Chair Nomination Odds above ___  by March 31?",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": ">10%",
+   "market_id": "1400261",
+   "quality": null,
+   "question": "Judy Shelton Fed Chair Nomination Odds >10% by March 31?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "rate_path",
+   "url": "https://polymarket.com/event/judy-shelton-fed-chair-nomination-odds-above-by-march-31",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person A",
+   "market_id": "515453",
+   "quality": null,
+   "question": "Will Trump announce Person A as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person C",
+   "market_id": "515455",
+   "quality": null,
+   "question": "Will Trump announce Person C as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person E",
+   "market_id": "515457",
+   "quality": null,
+   "question": "Will Trump announce Person E as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Person F",
+   "market_id": "515458",
+   "quality": null,
+   "question": "Will Trump announce Person F as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": null,
+   "market_id": "515459",
+   "quality": null,
+   "question": "Will Trump announce Person G as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1751284800,
+   "event_id": "15398",
+   "event_title": "Who will Trump announce as next Fed Chair before July?",
+   "external_source": null,
+   "flags": [
+    "reference_time_estimated_from_price_path",
+    "no_price_history"
+   ],
+   "group_item_title": "Other",
+   "market_id": "515460",
+   "quality": null,
+   "question": "Will Trump announce someone else as next Fed Chair?",
+   "relevance": "high",
+   "status": "unresolved",
+   "subcategory": "leadership",
+   "url": "https://polymarket.com/event/who-will-trump-announce-as-next-fed-chair-before-july",
+   "volume": 0.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "<200k",
+   "market_id": "254273",
+   "quality": null,
+   "question": "Will US gain less than 200k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 18151.23,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "200k-250k",
+   "market_id": "254274",
+   "quality": null,
+   "question": "Will US gain 200k-250k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 14648.41,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "250k-300k",
+   "market_id": "254275",
+   "quality": null,
+   "question": "Will US gain 250k-300k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 10104.67,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "300k-353k",
+   "market_id": "254276",
+   "quality": null,
+   "question": "Will US gain 300k-353k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 15173.16,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1709596800,
+   "event_id": "903390",
+   "event_title": "How many Jobs added in February?",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": ">353k (January #)",
+   "market_id": "254277",
+   "quality": null,
+   "question": "Will US gain more than 353k jobs in February?",
+   "relevance": "medium",
+   "status": "proposed",
+   "subcategory": "nonfarm_payrolls",
+   "url": "https://polymarket.com/event/how-many-jobs-added-in-february",
+   "volume": 24821.01,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "<$10b",
+   "market_id": "253778",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM under $10 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 604171.53,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "$10-30b",
+   "market_id": "253779",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM between $10-30 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 149306.39,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "$30-60b",
+   "market_id": "253782",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM between $30-60 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 109277.68,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1705622400,
+   "event_id": "903230",
+   "event_title": "Bitcoin ETFs first week combined AUM",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": ">$60b",
+   "market_id": "253783",
+   "quality": null,
+   "question": "BTC ETFs first week combined AUM over $60 billion?",
+   "relevance": "low",
+   "status": "proposed",
+   "subcategory": "price_direction",
+   "url": "https://polymarket.com/event/bitcoin-etfs-first-week-combined-aum",
+   "volume": 154511.21,
+   "winner": null
+  }
+ ],
+ "by_category_final": {
+  "crypto_events": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.9805458292500236,
+    "bss_vs_base_rate_ci95": [
+     0.964143065482676,
+     0.9932979426247721
+    ],
+    "bss_vs_uniform": 0.9776695833333333,
+    "bss_vs_uniform_ci95": [
+     0.9640595833333333,
+     0.9908731666666667
+    ],
+    "ci95": [
+     0.002290395833333334,
+     0.008985895833333334
+    ],
+    "mean_brier": 0.005582604166666667,
+    "mean_brier_base_rate": 0.2869618159732386,
+    "n_events": 12
+   },
+   "multiclass": {
+    "bss_vs_uniform": null,
+    "bss_vs_uniform_ci95": null,
+    "ci95": null,
+    "mean_brier": null,
+    "n_events": 0
+   },
+   "n_events": 12,
+   "pooled_bss_vs_uniform": 0.9776695833333333
+  },
+  "crypto_regulation": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.9715220860176548,
+    "bss_vs_base_rate_ci95": [
+     0.9344812857439351,
+     0.9932206046085724
+    ],
+    "bss_vs_uniform": 0.9761054114583333,
+    "bss_vs_uniform_ci95": [
+     0.9466214739583333,
+     0.9947271354166667
+    ],
+    "ci95": [
+     0.0013197356770833328,
+     0.013415494791666666
+    ],
+    "mean_brier": 0.005973647135416666,
+    "mean_brier_base_rate": 0.20976421022691485,
+    "n_events": 16
+   },
+   "multiclass": {
+    "bss_vs_uniform": null,
+    "bss_vs_uniform_ci95": null,
+    "ci95": null,
+    "mean_brier": null,
+    "n_events": 0
+   },
+   "n_events": 16,
+   "pooled_bss_vs_uniform": 0.9761054114583333
+  },
+  "fed": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.8439491680212601,
+    "bss_vs_base_rate_ci95": [
+     0.6957267524553223,
+     0.9472013795946109
+    ],
+    "bss_vs_uniform": 0.8645319412748644,
+    "bss_vs_uniform_ci95": [
+     0.7389665116485835,
+     0.956823475376733
+    ],
+    "ci95": [
+     0.01079482525617842,
+     0.06557493591772152
+    ],
+    "mean_brier": 0.033867014681283905,
+    "mean_brier_base_rate": 0.21702553105194525,
+    "n_events": 79
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.6841110430975813,
+    "bss_vs_uniform_ci95": [
+     0.560770411175336,
+     0.8075365628498441
+    ],
+    "ci95": [
+     0.15638379931158622,
+     0.35536502365197703
+    ],
+    "mean_brier": 0.25578000233847387,
+    "n_events": 46
+   },
+   "n_events": 125,
+   "pooled_bss_vs_uniform": 0.7466287166256235
+  },
+  "macro": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6662568055233469,
+    "bss_vs_base_rate_ci95": [
+     0.5541660035243796,
+     0.7663998676049263
+    ],
+    "bss_vs_uniform": 0.6581951059694637,
+    "bss_vs_uniform_ci95": [
+     0.5299383297109364,
+     0.7687454542740644
+    ],
+    "ci95": [
+     0.05784873426980766,
+     0.11776903992337938
+    ],
+    "mean_brier": 0.08545122350763407,
+    "mean_brier_base_rate": 0.25603884939625865,
+    "n_events": 109
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.44852614708749405,
+    "bss_vs_uniform_ci95": [
+     0.3683402271564947,
+     0.5264021230857834
+    ],
+    "ci95": [
+     0.40107049891051993,
+     0.5326081084313131
+    ],
+    "mean_brier": 0.46576012697967745,
+    "n_events": 129
+   },
+   "n_events": 238,
+   "pooled_bss_vs_uniform": 0.4904753441715798
+  }
+ },
+ "calc_version": "1.0.0",
+ "counts": {
+  "active": 349,
+  "markets": 2904,
+  "scored_primary_events": 400,
+  "units": 449
+ },
+ "fomc_transcribed_at": "2026-10-09",
+ "freshness": {
+  "last_success": {
+   "analyze": "2026-12-12T00:51:36Z",
+   "backfill": "2026-12-12T00:51:12Z",
+   "check": "2026-12-12T00:51:39Z",
+   "discover": "2026-12-12T09:47:59Z",
+   "resolve": "2026-12-12T00:50:56Z"
+  },
+  "latest_observation_ts": 1797068792
+ },
+ "generated_at": "2026-12-12T09:47:59Z",
+ "headline": {
+  "14d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6353350438571973,
+    "bss_vs_base_rate_ci95": [
+     0.5225334361307054,
+     0.734854201116516
+    ],
+    "bss_vs_uniform": 0.6872938933566433,
+    "bss_vs_uniform_ci95": [
+     0.5918236898712399,
+     0.7765319582167832
+    ],
+    "ci95": [
+     0.05589499839604839,
+     0.10210703287268287
+    ],
+    "mean_brier": 0.07817652666083917,
+    "mean_brier_base_rate": 0.21437904943688985,
+    "n_events": 143
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.33644717590600803,
+    "bss_vs_uniform_ci95": [
+     0.2727468855484355,
+     0.4011867664217996
+    ],
+    "ci95": [
+     0.4994392335785342,
+     0.6085233073613796
+    ],
+    "mean_brier": 0.5546731300887131,
+    "n_events": 165
+   },
+   "n_events": 308,
+   "pooled_bss_vs_uniform": 0.4086666146747603
+  },
+  "24h": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6617541317835416,
+    "bss_vs_base_rate_ci95": [
+     0.5726480265239319,
+     0.7463174350505912
+    ],
+    "bss_vs_uniform": 0.673074544560349,
+    "bss_vs_uniform_ci95": [
+     0.5847176398239824,
+     0.7597760784083766
+    ],
+    "ci95": [
+     0.060167658220866733,
+     0.10397126154035045
+    ],
+    "mean_brier": 0.08173136385991277,
+    "mean_brier_base_rate": 0.24163299995614212,
+    "n_events": 202
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.38031952741838404,
+    "bss_vs_uniform_ci95": [
+     0.30852218751839444,
+     0.44603328125694586
+    ],
+    "ci95": [
+     0.461775315021414,
+     0.5787961658943658
+    ],
+    "mean_brier": 0.517813729599464,
+    "n_events": 174
+   },
+   "n_events": 376,
+   "pooled_bss_vs_uniform": 0.455788471087494
+  },
+  "30d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.7117578053858007,
+    "bss_vs_base_rate_ci95": [
+     0.5618033317066327,
+     0.8386087208678944
+    ],
+    "bss_vs_uniform": 0.7723818509070295,
+    "bss_vs_uniform_ci95": [
+     0.6572801642857142,
+     0.8733510503968254
+    ],
+    "ci95": [
+     0.03174134211145997,
+     0.08570717740384616
+    ],
+    "mean_brier": 0.056904537273242635,
+    "mean_brier_base_rate": 0.1974191785120395,
+    "n_events": 91
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.3448627339479553,
+    "bss_vs_uniform_ci95": [
+     0.24299737847392078,
+     0.4401307746572576
+    ],
+    "ci95": [
+     0.46075674481002854,
+     0.6295145954977325
+    ],
+    "mean_brier": 0.5417006147089317,
+    "n_events": 83
+   },
+   "n_events": 174,
+   "pooled_bss_vs_uniform": 0.4512996928596611
+  },
+  "3d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.6326734962378655,
+    "bss_vs_base_rate_ci95": [
+     0.5501143710389826,
+     0.7099699208680224
+    ],
+    "bss_vs_uniform": 0.6471245283811143,
+    "bss_vs_uniform_ci95": [
+     0.5617320282454649,
+     0.7250088527008423
+    ],
+    "ci95": [
+     0.06886684479520976,
+     0.10959030161362164
+    ],
+    "mean_brier": 0.08821886790472142,
+    "mean_brier_base_rate": 0.24016472266822408,
+    "n_events": 196
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.37654924388682964,
+    "bss_vs_uniform_ci95": [
+     0.3102113829277928,
+     0.4431535211569848
+    ],
+    "ci95": [
+     0.4647013613050945,
+     0.57713134565663
+    ],
+    "mean_brier": 0.5209385401885459,
+    "n_events": 171
+   },
+   "n_events": 367,
+   "pooled_bss_vs_uniform": 0.4456444300240169
+  },
+  "7d": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.5984446853335839,
+    "bss_vs_base_rate_ci95": [
+     0.48820592637189797,
+     0.6937070710728297
+    ],
+    "bss_vs_uniform": 0.6238569415969215,
+    "bss_vs_uniform_ci95": [
+     0.5232030541630592,
+     0.7189307418614719
+    ],
+    "ci95": [
+     0.07030874886123137,
+     0.119247884503367
+    ],
+    "mean_brier": 0.09403576460076961,
+    "mean_brier_base_rate": 0.23417885697488,
+    "n_events": 165
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.34603154987915286,
+    "bss_vs_uniform_ci95": [
+     0.27907200405917254,
+     0.4127520580706131
+    ],
+    "ci95": [
+     0.4906358840736367,
+     0.6029194157729131
+    ],
+    "mean_brier": 0.5465597062740788,
+    "n_events": 171
+   },
+   "n_events": 336,
+   "pooled_bss_vs_uniform": 0.40826007109265805
+  },
+  "final": {
+   "binary_set": {
+    "bss_vs_base_rate": 0.7656405169071816,
+    "bss_vs_base_rate_ci95": [
+     0.6848701210253305,
+     0.8343316428265246
+    ],
+    "bss_vs_uniform": 0.7749583865496258,
+    "bss_vs_uniform_ci95": [
+     0.6962775071257574,
+     0.8412547852807173
+    ],
+    "ci95": [
+     0.03972894016157774,
+     0.07594918249541419
+    ],
+    "mean_brier": 0.05626040336259355,
+    "mean_brier_base_rate": 0.24006028098428409,
+    "n_events": 216
+   },
+   "multiclass": {
+    "bss_vs_uniform": 0.5085466184449181,
+    "bss_vs_uniform_ci95": [
+     0.43885834246936983,
+     0.5729519968432053
+    ],
+    "ci95": [
+     0.35621440937442395,
+     0.46833185088243257
+    ],
+    "mean_brier": 0.41056535135970396,
+    "n_events": 175
+   },
+   "n_events": 391,
+   "pooled_bss_vs_uniform": 0.58040706705304
+  }
+ },
+ "movers_24h": [],
+ "movers_7d": [
+  {
+   "category": "macro",
+   "current_p": 0.06,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.555,
+    "past_ts": 1796461211,
+    "pp_change": -49.5,
+    "relative_change_pct": -89.19
+   },
+   "end_ts": 1798779540,
+   "event_id": "956929",
+   "event_title": "How high will 30-year Treasury yield go before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "5.50%",
+   "liquidity": 3271.0848,
+   "market_id": "6070879",
+   "question": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-high-will-30-year-treasury-yield-go-before-2027",
+   "volume": 19110.739099000002,
+   "volume_24h": 64.25
+  },
+  {
+   "category": "macro",
+   "current_p": 0.03,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.465,
+    "past_ts": 1796461212,
+    "pp_change": -43.5,
+    "relative_change_pct": -93.55
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "0.4%",
+   "liquidity": 1642.93056,
+   "market_id": "7359711",
+   "question": "Will PCE MoM be 0.4% in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 10.051,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.03,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.455,
+    "past_ts": 1796461212,
+    "pp_change": -42.5,
+    "relative_change_pct": -93.41
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "4.0%",
+   "liquidity": 1683.14454,
+   "market_id": "7359705",
+   "question": "Will PCE YoY be 4.0% in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.03,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.45,
+    "past_ts": 1796461209,
+    "pp_change": -42.0,
+    "relative_change_pct": -93.33
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "4.1%+",
+   "liquidity": 1683.02456,
+   "market_id": "7359706",
+   "question": "Will PCE YoY be 4.1% or more in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.03,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.445,
+    "past_ts": 1796461210,
+    "pp_change": -41.5,
+    "relative_change_pct": -93.26
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "0.3%",
+   "liquidity": 1643.19455,
+   "market_id": "7359710",
+   "question": "Will PCE MoM be 0.3% in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 5.051,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.03,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.44,
+    "past_ts": 1796461209,
+    "pp_change": -41.0,
+    "relative_change_pct": -93.18
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "0.5%",
+   "liquidity": 1643.22855,
+   "market_id": "7359712",
+   "question": "Will PCE MoM be 0.5% in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 5.051,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.03,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.44,
+    "past_ts": 1796461209,
+    "pp_change": -41.0,
+    "relative_change_pct": -93.18
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "0.6%+",
+   "liquidity": 1643.28156,
+   "market_id": "7359713",
+   "question": "Will PCE MoM be 0.6% or more in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 5.051,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.04,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.445,
+    "past_ts": 1796461215,
+    "pp_change": -40.5,
+    "relative_change_pct": -91.01
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "3.9%",
+   "liquidity": 1676.3202,
+   "market_id": "7359704",
+   "question": "Will PCE YoY be 3.9% in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.055,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.455,
+    "past_ts": 1796461214,
+    "pp_change": -40.0,
+    "relative_change_pct": -87.91
+   },
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "\u22643.5%",
+   "liquidity": 1655.32,
+   "market_id": "7359700",
+   "question": "Will PCE YoY be 3.5% or less in November?",
+   "relevance": "medium",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "volume_24h": null
+  },
+  {
+   "category": "macro",
+   "current_p": 0.11,
+   "current_ts": 1797068792,
+   "d24h": null,
+   "d7d": {
+    "past_p": 0.49,
+    "past_ts": 1796461214,
+    "pp_change": -38.0,
+    "relative_change_pct": -77.55
+   },
+   "end_ts": 1798779540,
+   "event_id": "956931",
+   "event_title": "How high will 5-year Treasury yield go before 2027?",
+   "flag_24h": false,
+   "flag_7d": true,
+   "label": "5.00%",
+   "liquidity": 1885.672,
+   "market_id": "6071562",
+   "question": "Will the 5-year Treasury yield hit 5.00% before 2027?",
+   "relevance": "low",
+   "subcategory": "treasury_liquidity",
+   "url": "https://polymarket.com/event/how-high-will-5-year-treasury-yield-go-before-2027",
+   "volume": 29465.355169000002,
+   "volume_24h": null
+  }
+ ],
+ "recently_resolved": [
+  {
+   "brier": {
+    "14d": 0.013225,
+    "24h": 0.027225000000000003,
+    "3d": 0.0256,
+    "7d": 0.024025,
+    "final": 0.04000000000000001
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22640.1%",
+   "market_id": "6971953",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI MoM be 0.1% or lower?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 12964.831900999998,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.3364000000000001,
+    "24h": 0.33062499999999995,
+    "3d": 0.3844,
+    "7d": 0.378225,
+    "final": 0.354025
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.2%",
+   "market_id": "6971954",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI MoM be 0.2%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 8023.280052,
+   "winner": "Yes"
+  },
+  {
+   "brier": {
+    "14d": 0.140625,
+    "24h": 0.140625,
+    "3d": 0.1444,
+    "7d": 0.1444,
+    "final": 0.11560000000000002
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.3%",
+   "market_id": "6971955",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI MoM be 0.3%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 7956.182555,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.0042250000000000005,
+    "24h": 0.0006502499999999999,
+    "3d": 0.0064,
+    "7d": 0.0064,
+    "final": 0.0018922499999999998
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.4%",
+   "market_id": "6971956",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI MoM be 0.4%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 3745.6450810000006,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.00216225,
+    "24h": 0.00070225,
+    "3d": 0.000169,
+    "7d": 0.000169,
+    "final": 0.00034224999999999994
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.5%",
+   "market_id": "6971958",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI MoM be 0.5%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 2013.5368839999996,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.00075625,
+    "24h": 2.5e-05,
+    "3d": 5.625e-05,
+    "7d": 3.0249999999999997e-05,
+    "final": 3.0249999999999997e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.6%",
+   "market_id": "6971960",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI MoM be 0.6%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 765.8134,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 3.0249999999999997e-05,
+    "24h": 1e-06,
+    "3d": 2.25e-06,
+    "7d": 2.25e-06,
+    "final": 1e-06
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366218",
+   "event_title": "Core CPI MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.7%+",
+   "market_id": "6971962",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI MoM be 0.7% or higher?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+   "volume": 709.579,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 9e-06,
+    "24h": 2.5e-07,
+    "3d": 2.25e-06,
+    "7d": 2.25e-06,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22642.3%",
+   "market_id": "6971957",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 2.3% or lower?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 2343.40871,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.0011902500000000001,
+    "24h": 2.5e-07,
+    "3d": 2.25e-06,
+    "7d": 2.25e-06,
+    "final": 6.4e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.4%",
+   "market_id": "6971959",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 2.4%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 1667.3053650000002,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 1.6e-05,
+    "24h": 2.5e-07,
+    "3d": 2.25e-06,
+    "7d": 2.25e-06,
+    "final": 4.225e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.5%",
+   "market_id": "6971961",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 2.5%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 2310.64829,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.0006002500000000001,
+    "24h": 5.625e-05,
+    "3d": 4.9000000000000005e-05,
+    "7d": 0.00055225,
+    "final": 7.225000000000001e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.6%",
+   "market_id": "6971963",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 2.6%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 5406.637918,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.003249,
+    "24h": 0.00207025,
+    "3d": 0.0064,
+    "7d": 0.001024,
+    "final": 0.002704
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.7%",
+   "market_id": "6971964",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 2.7%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 3764.6211599999997,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.038025,
+    "24h": 0.0961,
+    "3d": 0.04202499999999999,
+    "7d": 0.0529,
+    "final": 0.09922500000000001
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.8%",
+   "market_id": "6971965",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 2.8%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 10919.982807,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.3481000000000001,
+    "24h": 0.3192249999999999,
+    "3d": 0.3249000000000001,
+    "7d": 0.33062499999999995,
+    "final": 0.31360000000000005
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "2.9%",
+   "market_id": "6971966",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 2.9%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 19635.674397000003,
+   "winner": "Yes"
+  },
+  {
+   "brier": {
+    "14d": 0.00390625,
+    "24h": 0.000225,
+    "3d": 0.00018224999999999998,
+    "7d": 0.004096,
+    "final": 8.099999999999999e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.1%",
+   "market_id": "6971968",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 3.1%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 4651.650837000001,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 4e-06,
+    "24h": 2.0249999999999998e-05,
+    "3d": 9.025e-05,
+    "7d": 0.00021025000000000001,
+    "final": 2.5e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22653.2%",
+   "market_id": "6971969",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 3.2% or higher?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 2784.202435,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.00021025000000000001,
+    "24h": 2.5e-07,
+    "3d": 2.5e-07,
+    "7d": 2.25e-06,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "0.5%",
+   "market_id": "7001294",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be 0.5%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 717.2023449999999,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.00013225,
+    "24h": 2.5e-07,
+    "3d": 2.5e-07,
+    "7d": 2.25e-06,
+    "final": 2.5e-07
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [],
+   "group_item_title": "\u22650.6%",
+   "market_id": "7001296",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be 0.6% or higher?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 1218.871154,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.060024999999999995,
+    "24h": 0.0324,
+    "3d": 0.0576,
+    "7d": 0.0576,
+    "final": 0.034225
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796909400,
+   "event_id": "1366219",
+   "event_title": "Core CPI YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.0%",
+   "market_id": "6971967",
+   "quality": "B",
+   "question": "Will November 2026 Core CPI YoY be 3.0%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "core_cpi",
+   "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+   "volume": 10017.996765,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.00330625,
+    "24h": 0.0046240000000000005,
+    "3d": 0.00235225,
+    "7d": 0.006889000000000001,
+    "final": 0.00366025
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u2264-0.3%",
+   "market_id": "7001284",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be -0.3% or lower?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 26168.752346,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.060024999999999995,
+    "24h": 0.06760000000000001,
+    "3d": 0.0625,
+    "7d": 0.038025,
+    "final": 0.0625
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "-0.2%",
+   "market_id": "7001285",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be -0.2%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 12444.372075,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.354025,
+    "24h": 0.2862249999999999,
+    "3d": 0.354025,
+    "7d": 0.2862249999999999,
+    "final": 0.265225
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "-0.1%",
+   "market_id": "7001286",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be -0.1%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 14912.972516000005,
+   "winner": "Yes"
+  },
+  {
+   "brier": {
+    "14d": 0.046224999999999995,
+    "24h": 0.038025,
+    "3d": 0.0576,
+    "7d": 0.050625,
+    "final": 0.0324
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.0%",
+   "market_id": "7001287",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be 0.0%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 10092.239887000002,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.0019359999999999998,
+    "24h": 0.00048399999999999995,
+    "3d": 0.00207025,
+    "7d": 0.0017222500000000003,
+    "final": 0.0006502499999999999
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.1%",
+   "market_id": "7001288",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be 0.1%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 14925.427403000002,
+   "winner": "No"
+  },
+  {
+   "brier": {
+    "14d": 0.000144,
+    "24h": 3.0249999999999997e-05,
+    "3d": 3.0249999999999997e-05,
+    "7d": 3.0249999999999997e-05,
+    "final": 3.6e-05
+   },
+   "clarity_milestone": null,
+   "current_p": null,
+   "end_ts": 1796965140,
+   "event_id": "1375477",
+   "event_title": "November Inflation US - Monthly",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.2%",
+   "market_id": "7001289",
+   "quality": "B",
+   "question": "Will November 2026 CPI MoM be 0.2%?",
+   "relevance": "medium",
+   "status": "final",
+   "subcategory": "cpi",
+   "url": "https://polymarket.com/event/november-inflation-us-monthly",
+   "volume": 3845.4288129999995,
+   "winner": "No"
+  }
+ ],
+ "rules_version": "1.2.0",
+ "upcoming": [
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0275,
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22640.0%",
+   "market_id": "7359573",
+   "quality": null,
+   "question": "Will Core PCE MoM be 0.0% or less in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 277.347496,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.092,
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.1%",
+   "market_id": "7359586",
+   "quality": null,
+   "question": "Will Core PCE MoM be 0.1% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 1050.70443,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.66,
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.2%",
+   "market_id": "7359595",
+   "quality": null,
+   "question": "Will Core PCE MoM be 0.2% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 8221.125773,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.245,
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.3%",
+   "market_id": "7359602",
+   "quality": null,
+   "question": "Will Core PCE MoM be 0.3% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 3429.934745,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.029,
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.4%",
+   "market_id": "7359610",
+   "quality": null,
+   "question": "Will Core PCE MoM be 0.4% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 1745.837325,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0235,
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.5%",
+   "market_id": "7359616",
+   "quality": null,
+   "question": "Will Core PCE MoM be 0.5% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 581.3981729999999,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.0035,
+   "end_ts": 1798032600,
+   "event_id": "1460857",
+   "event_title": "Core PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.6%+",
+   "market_id": "7359617",
+   "quality": null,
+   "question": "Will Core PCE MoM be 0.6% or more in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-mom-november-2026",
+   "volume": 259.812491,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.03,
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22643.0%",
+   "market_id": "7359666",
+   "quality": null,
+   "question": "Will Core PCE YoY be 3.0% or less in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 188.54390999999998,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.03,
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.1%",
+   "market_id": "7359667",
+   "quality": null,
+   "question": "Will Core PCE YoY be 3.1% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 309.843631,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.062,
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.2%",
+   "market_id": "7359668",
+   "quality": null,
+   "question": "Will Core PCE YoY be 3.2% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 999.775133,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.445,
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.3%",
+   "market_id": "7359669",
+   "quality": null,
+   "question": "Will Core PCE YoY be 3.3% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 2567.484079,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.375,
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.4%",
+   "market_id": "7359670",
+   "quality": null,
+   "question": "Will Core PCE YoY be 3.4% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 3313.3350290000003,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.021,
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.5%",
+   "market_id": "7359671",
+   "quality": null,
+   "question": "Will Core PCE YoY be 3.5% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 5695.1941400000005,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.028,
+   "end_ts": 1798032600,
+   "event_id": "1460858",
+   "event_title": "Core PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.6%+",
+   "market_id": "7359672",
+   "quality": null,
+   "question": "Will Core PCE YoY be 3.6% or more in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/core-pce-yoy-november-2026",
+   "volume": 633.8090369999999,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.055,
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22643.5%",
+   "market_id": "7359700",
+   "quality": null,
+   "question": "Will PCE YoY be 3.5% or less in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.27,
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.6%",
+   "market_id": "7359701",
+   "quality": null,
+   "question": "Will PCE YoY be 3.6% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.45,
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.7%",
+   "market_id": "7359702",
+   "quality": null,
+   "question": "Will PCE YoY be 3.7% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.205,
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.8%",
+   "market_id": "7359703",
+   "quality": null,
+   "question": "Will PCE YoY be 3.8% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.04,
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "3.9%",
+   "market_id": "7359704",
+   "quality": null,
+   "question": "Will PCE YoY be 3.9% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.03,
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.0%",
+   "market_id": "7359705",
+   "quality": null,
+   "question": "Will PCE YoY be 4.0% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.03,
+   "end_ts": 1798032600,
+   "event_id": "1460878",
+   "event_title": "PCE YoY - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "4.1%+",
+   "market_id": "7359706",
+   "quality": null,
+   "question": "Will PCE YoY be 4.1% or more in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-yoy-november-2026",
+   "volume": null,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.35,
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "\u22640.0%",
+   "market_id": "7359707",
+   "quality": null,
+   "question": "Will PCE MoM be 0.0% or less in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 5.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.395,
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.1%",
+   "market_id": "7359708",
+   "quality": null,
+   "question": "Will PCE MoM be 0.1% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 10.0,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.335,
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.2%",
+   "market_id": "7359709",
+   "quality": null,
+   "question": "Will PCE MoM be 0.2% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 109.991426,
+   "winner": null
+  },
+  {
+   "brier": {},
+   "clarity_milestone": null,
+   "current_p": 0.03,
+   "end_ts": 1798032600,
+   "event_id": "1460879",
+   "event_title": "PCE MoM - November 2026",
+   "external_source": null,
+   "flags": [
+    "reference_time_is_market_end_date"
+   ],
+   "group_item_title": "0.3%",
+   "market_id": "7359710",
+   "quality": null,
+   "question": "Will PCE MoM be 0.3% in November?",
+   "relevance": "medium",
+   "status": "unresolved",
+   "subcategory": "pce",
+   "url": "https://polymarket.com/event/pce-mom-november-2026",
+   "volume": 5.051,
+   "winner": null
+  }
+ ]
+}
